@@ -1,4 +1,5 @@
 [
-    { "id": 1, "name": "Git", "course": "Version control - updated by piyush in _new branch" },
-    { "id": 2, "name": "GitHub", "course": "Code hosting - updated by piyush in _new branch" }
+    { "id": 1, "name": "Git", "course": "Version control - edited on main" },
+    { "id": 2, "name": "GitHub", "course": "Code hosting" }
 ]
+
