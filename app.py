@@ -24,6 +24,7 @@ def todo():
     return render_template("todo.html")
 
 
+
 @app.route("/api")
 def api():
     with open(os.path.join(BASE_DIR, "data.json")) as file:
